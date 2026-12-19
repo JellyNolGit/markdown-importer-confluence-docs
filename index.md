@@ -38,3 +38,56 @@ Frontmatter blocks at the very top of a Markdown file (starting on line 1) are s
 title: Architecture Overview
 tags: [architecture, backend, onboarding]
 ---
+```
+
+### GitHub & Obsidian Callouts
+Callout blockquotes are converted into native Confluence panel macros:
+
+| Markdown Syntax | Confluence Macro |
+| :--- | :--- |
+| `> [!NOTE]` | Info Panel |
+| `> [!TIP]` | Tip Panel |
+| `> [!IMPORTANT]` | Note Panel |
+| `> [!WARNING]` | Warning Panel |
+| `> [!CAUTION]` | Warning Panel |
+
+### Obsidian Wikilinks & Embeds
+* `[[Page Name]]` and `[[folder/page|Custom Label]]` are resolved to native Confluence page links.
+* `![[diagram.png]]` embeds local images from the `.zip` archive even without specifying the subfolder path.
+
+### Images, Attachments & Internal Links
+* **Images** (`.png`, `.jpg`, `.jpeg`, `.gif`, `.webp`, `.svg`) referenced via relative paths or Obsidian embeds are uploaded as page attachments and rendered inline. External `http(s)://` images are also supported.
+* **Documents & files** (`.pdf`, `.doc`, `.docx`, `.xls`, `.xlsx`, `.ppt`, `.pptx`, `.csv`, `.txt`, `.json`, `.xml`, `.zip`) linked via relative paths are uploaded as Confluence attachments and converted into native download links.
+* **Relative `.md` links** (e.g., `[Setup Guide](./guides/setup.md)`) are automatically rewritten to native Confluence page links.
+* **Code blocks** with language tags (e.g., ` ```javascript `) are converted into native Confluence Code macros with syntax highlighting.
+
+### Built-In Rate-Limit Resilience & Languages
+* Automatically retries temporary API rate limits (`HTTP 429`) and transient `5xx` responses using exponential backoff.
+* Automatically displays in **English** by default, or **Spanish** when the user's Confluence language is set to Spanish.
+
+---
+
+## Limitations & Best Practices
+
+* **Keep the browser tab open during import:** Files are parsed client-side in your browser; closing the tab mid-import will stop the process.
+* **Frontmatter placement:** YAML Frontmatter must begin on line 1 with `---` on its own line.
+* **Confluence space uniqueness:** Page titles must be unique per space. If two files have the same name in different folders, use explicit folder paths in links (e.g., `./frontend/README.md` or `[[frontend/README]]`) to guarantee exact link targeting.
+
+---
+
+## Permissions Explained
+
+The app requests only the minimum Confluence scopes required to perform user-triggered imports:
+
+* `read:space:confluence` — Detects the active Confluence space ID.
+* `read:page:confluence` — Lists existing pages for the parent selector and checks existing titles in Upsert mode.
+* `write:page:confluence` — Creates folder hierarchy pages and creates/updates imported Markdown pages.
+* `write:confluence-file` — Uploads local images and file attachments referenced in Markdown documents.
+* `read:label:confluence` & `write:label:confluence` — Applies YAML Frontmatter tags as Confluence page labels.
+
+---
+
+## Support & Privacy
+
+* **Need help or found a bug?** Open an issue on our [Support Tracker](https://github.com/[YOUR-GITHUB-USERNAME]/markdown-importer-confluence-docs/issues) or email us at **[jelloren@protonmail.com]**.
+* **Privacy & Security:** Read our [Privacy Policy](./privacy.md).
