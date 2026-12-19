@@ -89,5 +89,5 @@ The app requests only the minimum Confluence scopes required to perform user-tri
 
 ## Support & Privacy
 
-* **Need help or found a bug?** Open an issue on our [Support Tracker](https://github.com/[YOUR-GITHUB-USERNAME]/markdown-importer-confluence-docs/issues) or email us at **[jelloren@protonmail.com]**.
+* **Need help or found a bug?** Open an issue on our [Support Tracker](https://github.com/JellyNolGit/markdown-importer-confluence-docs/issues) or email us at **[jelloren@protonmail.com]**.
 * **Privacy & Security:** Read our [Privacy Policy](./privacy.md).
