@@ -2,7 +2,7 @@
 
 Welcome to the official documentation and support repository for **Markdown & ZIP Importer for Confluence** (built 100% on Atlassian Forge).
 
-* **Documentation:** [Read the full user guide](./index.md)
+* **Documentation:** [Read the full user guide](./Documentation.md)
 * **Privacy Policy:** [Read our Privacy Policy](./privacy.md)
 * **Bug Reports & Feature Requests:** [Open a GitHub Issue](https://github.com/JellyNolGit/markdown-importer-confluence-docs/issues)
 * **Direct Support Email:** [jellynolsupport@gmail.com]
