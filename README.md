@@ -5,7 +5,7 @@ Welcome to the official documentation and support repository for **Markdown & ZI
 * **Documentation:** [Read the full user guide](./index.md)
 * **Privacy Policy:** [Read our Privacy Policy](./privacy.md)
 * **Bug Reports & Feature Requests:** [Open a GitHub Issue](https://github.com/JellyNolGit/markdown-importer-confluence-docs/issues)
-* **Direct Support Email:** [your-email@domain.com]
+* **Direct Support Email:** [jellynolsupport@gmail.com]
 
 ## Reporting an Issue
 When opening a support issue, please include:
