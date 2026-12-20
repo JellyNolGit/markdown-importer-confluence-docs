@@ -26,7 +26,7 @@ Because the App does not store any customer data outside of Confluence Cloud, un
 If you contact us via email or our public GitHub Issues tracker for support, we only use the information you voluntarily provide to resolve your request.
 
 For privacy, security, or data protection inquiries, contact:
-**Email:** [jelloren@protonmail.com]
+**Email:** [jellynolsupport@gmail.com]
 
 ---
 
